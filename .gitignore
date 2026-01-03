@@ -1,0 +1,5 @@
+# Google / Firebase secrets
+*.json
+citizen/safecity-citizen.json
+goverment/safecity.json
+.env
